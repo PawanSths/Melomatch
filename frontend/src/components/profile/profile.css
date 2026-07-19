@@ -1,0 +1,145 @@
+/* homepage.css */
+
+/* General styles */
+.home-container {
+  margin: 0 auto; /* Center the container */
+  width: 900px;
+  padding: 20px;
+  overflow-y: auto; /* Add vertical scroll when needed */
+  
+  max-height: 800px; /* Define the maximum height for scrollability */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f8fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Post container styles */
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.post {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.1);
+}
+
+/* Post user and content styles */
+.post p {
+  margin-bottom: 10px;
+}
+
+/* Textarea for new posts */
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+/* Button styles */
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e6e6e6;
+}
+
+/* Input field styles */
+input[type='text'] {
+  width: calc(100% - 40px);
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Follow button styles */
+
+
+
+
+
+.post-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Adjust the gap between elements */
+}
+
+/* Style for embedded Spotify iframe */
+.post-content iframe {
+  width: 80%; /* Adjust this value to make it longer */
+  max-width: 800%; /* Ensures it stays within its container */
+}
+.like{
+  float: right;
+  margin-top: -40px;
+  margin-right: 70px;
+  cursor: pointer;
+  
+}
+
+.Followbtn{
+  background-color: #3e8e41;
+  
+  padding: 3px;
+  border: black;
+  border-radius: 5px;
+  float: right;
+  margin-top: -50px;
+  cursor: pointer;
+  color:white;
+  
+  
+
+}
+
+/* Remaining existing styles */
+
+/* Remaining existing styles */
+
+.comment-section {
+  margin-top: 10px;
+}
+
+.comment-view {
+  font-size: small;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.lbl_comments{
+  background-color: #8e3e41;
+  font-size: smaller;
+  padding:10px;
+  
+  float: right;
+  float: right;
+  margin-top: 40px;
+  margin-right: 0px;
+  cursor: pointer;
+  
+}
+.lbl_addcomment{
+  font-size: small;
+  padding: 10px;
+  width: 100px;
+}
+
+
+
